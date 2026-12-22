@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use these snakes, please cite this page."
+type: dataset
+title: "A snake with 2,986 edges in the 13-dimensional cube"
+authors:
+  - family-names: Aydin
+    given-names: Seyed Rastin
+date-released: 2026-12-22
+license: CC-BY-4.0
+url: "https://github.com/rastinmajzoob/snake-in-the-box-2986"
+abstract: "Explicit induced paths (snakes) with 2,986 edges in the 13-dimensional hypercube and with 1,496 edges in the 12-dimensional hypercube. Found on 21 December 2026 with the AI system Claude Opus 5.6 (Anthropic), which worked out the methods, wrote all programs and ran all searches."
+keywords:
+  - snake-in-the-box
+  - hypercube
+  - induced path
