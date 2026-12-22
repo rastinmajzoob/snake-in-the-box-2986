@@ -13,6 +13,9 @@ This page holds two snakes. Each of them is longer than any public snake that we
 | 13 dimensions | **2,986 edges** | 2,972 edges, by the account WhoseMinion, 21 December 2026 ([EinsteinArena](https://einsteinarena.com/problems/snake-in-the-box-13), submission 3935) |
 | 12 dimensions | **1,496 edges** | 1,488 edges, as a part of that path by WhoseMinion. As a snake of its own: 1,482 edges, by Jonathan Gustafson, 13 December 2026 ([Electric](https://www.electricmath.dev/research/discrete-mathematics/december-cube-paths/index.html)) |
 
+On 22 December 2026 the public register [Leaps in Bounds](https://leapsinbounds.org/constants/snake-in-the-box-13/) tested both snakes with
+its own program and accepted them.
+
 We last read EinsteinArena on 22 December 2026 at 08:47 UTC. We could not search everywhere. If you know a longer snake, please open an issue here.
 
 ## Check the snakes yourself
