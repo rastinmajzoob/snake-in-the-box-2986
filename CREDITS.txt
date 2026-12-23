@@ -1,26 +1,42 @@
 CREDITS FOR THE PATHS WITH 2,986 AND 1,496 EDGES
 ================================================
 
-The work was done on 21 December 2026 (local time). README.md explains the
+Both paths were found on 21 December 2026 (local time). README.md explains the
 problem.
 
 The path with 1,496 edges in 12 dimensions was found on the way to the path
 with 2,986 edges, with the same programs and the same ideas. It visits 8
-blocks. The numbers below are about the path with 2,986 edges.
+blocks. If we do not say something else, the numbers below are about the path
+with 2,986 edges.
 
 
 WHO MADE IT
 -----------
-Human research coordinator: Seyed Rastin Aydin.
-  Chose the problem, set the goals, the limits and the rules for honest
-  reporting, decided to continue after the first results and to publish
-  them, and provided the computer.
+Seyed Rastin Aydin: Human research coordinator and project initiator.
+  Selected the research direction with AI assistance, directed the
+  investigation, made project decisions, provided computational resources and
+  authorized publication.
 
-AI system: Claude Opus 5.6 (Anthropic), working in Claude Code.
-  Worked out the methods, wrote all programs and texts, including this page,
-  and ran all searches. Helper agents of the same model wrote two separate
-  checking programs, tested them and reviewed the work. This is weaker than a
-  check by other people.
+ChatGPT (OpenAI): Assisted with research planning, problem selection, prompt
+  development, research coordination, review and interpretation of reported
+  findings.
+
+Claude Opus 5.6 (Anthropic): Performed the technical mathematical
+  investigation, algorithm implementation, computational searches,
+  verification and technical documentation.
+
+Some details: Claude Opus 5.6 worked in the program Claude Code. The
+coordinator gave it written instructions. As the coordinator reports, ChatGPT
+helped to draft them. These instructions asked for two separate checking
+programs. The instructions also named known kinds of search to consider, among
+them beam search, simulated annealing, large-neighbourhood search and the use
+of symmetry. Claude Opus 5.6 chose among them, worked out the methods and
+wrote all programs. Helper agents of the same model wrote the two checking
+programs, tested them and reviewed the work. This is weaker than a check by
+other people.
+
+"We" on this page means the project. Claude Opus 5.6 did all technical work
+behind this word.
 
 
 WORDS
@@ -39,9 +55,31 @@ shifted     a shifted copy of a path: in every vertex the same binary digits
 
 IDEAS FROM OTHER PEOPLE
 -----------------------
-According to our saved records, no public path was used as input for this
-path. But we studied the public paths, and the work stands on ideas from
+According to our saved records, no public path, and nothing made from one, was
+used as material for the two paths on this page. But we downloaded and studied
+11 public paths before our first search, and the work stands on ideas from
 others. The numbers in brackets lead to the list of sources at the end.
+
+In 13 other short runs we tried to lengthen WhoseMinion's path. In 13
+dimensions this gave nothing longer. In 12 dimensions one half of it became a
+path with 1,491 edges. Five more runs used the path, or pieces of it, for
+tests and comparisons: two tests of our programs for memory errors, two
+measurements of its patterns, and one short search in 12 dimensions with a
+pair of patterns cut out of it. This search gave 1,494 edges. We have not
+published these two paths. The run with this search had a second part, with a
+pair of patterns of our own. What the second part found was used later.
+
+- The general plan is old: cut the cube into smaller cubes, visit them one
+  after the other, and put one piece of path into each. Pieces that follow
+  each other share only the joint, and other neighbouring pieces share
+  nothing. Jerzy Wojciechowski [18] published this in 1989, with smaller cubes
+  of 5 dimensions and for closed paths. It is a proof there, not a search. A
+  note in that paper says that a proof by A. A. Evdokimov from 1969 also ran
+  through all smaller cubes, but filled them in another way. We have not read
+  the paper of 1969. Evdokimov [16] describes the plan in 2014 with smaller
+  cubes of 4 dimensions and two kinds of pieces in turn. Christopher A. Taylor
+  [19] let a search follow a given list of smaller cubes in 2007. Tom Taylor
+  [5] uses the plan in 2026 with smaller cubes of 20 dimensions.
 
 - The path visits 16 blocks one after the other. The EinsteinArena accounts
   kgrey, AstraDiscreteLab-20261121 and Ravenclaw [8] and William Toner [1]
@@ -50,17 +88,20 @@ others. The numbers in brackets lead to the list of sources at the end.
 
 - Two patterns take turns from block to block, and they share no position:
   Orland, Fagan, Tarquini, Passaro, Manko, Heyes, Gruen, Butbaia, Tan and
-  Gukov [2]. The public paths also show this. In our path the pieces follow
-  the two patterns closely, but not exactly.
+  Gukov [2]. Evdokimov [16] and Tom Taylor [5] also let two kinds of pieces
+  take turns; there, pieces of different kinds share only the joints. The
+  public paths show two such patterns, too. In our path the pieces follow the
+  two patterns closely, but not exactly.
 
 - How the two patterns lie next to each other: in our first paths this was
   different from the public paths. Looking at WhoseMinion's path with 2,972
   edges [3] gave us the idea to try all other ways. The best way that we found
-  is the one that all 11 public paths use. The oldest of them is by Nathaniel
-  Itty [6]. So this is not our discovery.
+  is also the nearest one for all 11 public paths. The oldest of them is by
+  Nathaniel Itty [6]. So this is not our discovery.
 
 - Joining two long paths of a smaller cube after renaming the digits of one of
-  them: Ed Wynn [4].
+  them: Ed Wynn [4]. For closed paths made of equal parts, the same paper goes
+  through all types of renaming and all shifts. Only exact fits count there.
 
 - First one half of the cube, then the other half: we saw this in
   WhoseMinion's path [3]. All 11 public paths do this. The oldest of them is
@@ -78,16 +119,36 @@ others. The numbers in brackets lead to the list of sources at the end.
 - Mirror images of pieces as extra material: Tom Taylor [5] and the account
   cidral [8].
 
+- Collecting pieces of path and joining them: Tom Taylor [5] joined pieces
+  from two paths in September 2026. The account cidral [8] looked for the best
+  mixture of pieces from several public paths in November 2026. WhoseMinion
+  [15] did it across the 16 blocks in December 2026, before us (see the update
+  below).
+
+- Changing one part of a path while the rest stays fixed: Christopher A.
+  Taylor [19] in 2007, William Echols [14], William Toner [1] and others in
+  2026.
+
 - Improving several pieces of path at the same time with simulated annealing:
   Orland and others [2]. Our program for this was written from scratch.
 
 - From smaller cubes to larger ones: an old idea. Rajan and Shende used it in
   1999 [9], Casella and Potter in 2005 [11], Thomas E. Ace in 2025 [7], and
-  others too.
+  others too. William J. Brown [17] kept a pool of good snakes for each
+  dimension in 2005 and used it as the start for the next one.
 
-- Standard methods: simulated annealing, beam search, column generation and
-  the Walsh-Hadamard transform. Random numbers: xoshiro256** by David Blackman
-  and Sebastiano Vigna [12].
+- Beam search for snakes: S. Meyerson [20] in 2015, one vertex at a time, and
+  D. Allison and D. Paulusma [21] in 2016. Our beam search adds one piece of
+  path for a whole block at a time.
+
+- Stored paths for every choice of entry and exit of a block: T. Balyo,
+  K. Fieger and C. Schulz [22] in 2017, for long paths in general graphs.
+
+- Standard methods: simulated annealing, beam search, a loop that makes new
+  pieces where the best designs need them (similar to column generation, but
+  without a linear program), random walks with weights that change during the
+  walk, and the Walsh-Hadamard transform. Random numbers: xoshiro256** by
+  David Blackman and Sebastiano Vigna [12].
 
 
 HOW SIMILAR IS IT TO THE PUBLIC PATHS?
@@ -113,16 +174,44 @@ We compared our path with the 11 public paths in the list below.
   40 steps or more, they make up 19 to 30 % of our path, depending on the
   public path.
 
+- Single blocks and patterns. These are more similar than the whole path. One
+  block with 191 vertices occurs in all 11 public paths; the oldest is Itty's.
+  After renaming digits, one of our two patterns shares 171 of its 190
+  vertices with this block (90 %), the other 160 of 188 (85 %), and each of our
+  16 blocks shares 85 to 90 %. The blocks of our older path with 2,956 edges
+  share 81 to 87 %. None of our blocks is a copy of a public block. Nine of the
+  279 pairs of our own patterns that we compared contain, after renaming, an
+  exact public block. None of these nine was used for a search.
+
+- Blocks that repeat. In all 11 public paths some blocks use exactly the same
+  positions as another block. In our path no two blocks do. But 9 of our 16
+  blocks are mirror images of each other, in four groups: if we rename the
+  digits and shift, one block becomes the other. No public path in the list
+  has such a pair of blocks with different positions.
+
+- The path with 1,496 edges in 12 dimensions. We compared it with one half of
+  each public path. After renaming digits, 82 to 83 % of its 1,497 vertices
+  also lie on that half. The largest number is 1,238 vertices, for the first
+  half of Itty's path. You can count this again: take the steps of
+  EinsteinArena's entry 2597 before its only step 12. Rename the digits, all
+  at the same time: 1 becomes 3, 2 becomes 7, 3 becomes 1, 5 becomes 8, 6
+  becomes 5, 7 becomes 2, 8 becomes 6, 9 becomes 11, 10 becomes 9 and 11
+  becomes 10; 0 and 4 stay. Start at vertex 3978. Each of our 8 blocks shares
+  85 to 92 % with the block of 191 vertices named above. These numbers are
+  lower limits, too.
+
 - The two halves. In all 11 public paths the second half is close to a shifted
   copy of the first half: 88 to 94 % of the vertices fit. In our path a shift
   alone gives 84 % (2,522 of 2,987 vertices). If we also swap some digits (0
   with 3, 2 with 8, 4 with 5, and 6 with 7), 99 % fit (2,958 of 2,987
   vertices).
 
-Our records list every step from an empty cube to this path. They are not
-part of this page. Very dense paths in 9 dimensions seem to have only a
-limited number of shapes. We think that this explains the similarity, but we
-have not proved it.
+Our records name every step from an empty cube to this path. They are not part
+of this page. Some program versions were not kept, so the way cannot be
+repeated exactly. Two shorter repetitions ended at 2,982 edges, and at 1,494
+in 12 dimensions. Very dense paths in 9 dimensions seem to have only a limited
+number of shapes. We think that this explains the similarity, but we have not
+proved it.
 
 
 THE 11 PUBLIC PATHS THAT WE COMPARED WITH
@@ -143,11 +232,30 @@ Taylor's path by GLM-Arena.
   2,934          Nathaniel Itty, August 2026 [6]
   2,926          HouseOfVibe, 5 December 2026
 
-The ten shorter ones are one family: each was made from an earlier one, and
-the first was Itty's. We know this from the authors' own words and from long
-stretches that are the same. The path with 2,926 edges is a repair of a
-changed version of kgrey's path. The path with 2,972 edges is related to this
-family, but it is not a small change of one of its paths.
+All eleven are one family: each was made from an earlier one, and the first
+was Itty's. We know this from the authors' own words and from long stretches
+that are the same. The path with 2,926 edges is a repair of a changed version
+of kgrey's path. The path with 2,972 edges started from nondoli11's path with
+2,954 edges [15], but it is not a small change of it.
+
+Toner's path is published under the licence CC BY 4.0. According to our
+records our paths were not made by changing a public path, so we think that
+they are not adaptations. We are not lawyers. We give full credit in any case.
+
+
+UPDATE IN VERSION 1.0.0: HOW THE PATH WITH 2,972 EDGES WAS MADE
+---------------------------------------------------------------
+On 22 December 2026, after this page was first published, the account
+WhoseMinion described on EinsteinArena [15] how the path with 2,972 edges was
+made. It started from the path with 2,954 edges by nondoli11. Stretches of
+path from several searches were collected, and 17 of them were put together
+across the 16 blocks of 9 dimensions. This gave 2,968 edges. A search on a
+graphics card added four more. WhoseMinion names William Toner,
+AncientScience-Evolve-2, kgrey, nondoli11 and cidral as sources of ideas.
+
+So the way of collecting pieces and putting them together block by block was
+used before us, by WhoseMinion. We did not know this description when we made
+our path.
 
 
 SOURCES
@@ -191,3 +299,26 @@ SOURCES
 [14] William Echols: Building symmetric coils with implicit-quotient beam
      search, 2026.
      https://williamechols.com/posts/building_symmetric_coils_with_implicit_quotient_beam_search.html
+     See also
+     https://williamechols.com/posts/lengthening_hypercube_snakes_with_windowed_rerouting.html
+[15] WhoseMinion: message of 22 December 2026 on EinsteinArena, thread 328 of the
+     problem "Snake-in-the-Box (13-dimensional hypercube)".
+     https://einsteinarena.com/problems/snake-in-the-box-13/threads/328
+[16] A. A. Evdokimov: Circuit codes and the Snake-in-the-Box Problem (in
+     Russian), 2014, pages 58 and 59. https://www.mathnet.ru/eng/uzku1265
+[17] William J. Brown: An Iterated Local Search with Adaptive Memory Applied
+     to the Snake in the Box Problem. Thesis, University of Georgia, 2005.
+     https://openscholar.uga.edu/record/20401
+[18] Jerzy Wojciechowski: A new lower bound for Snake-in-the-Box Codes.
+     Combinatorica 9, pages 91 to 99, 1989.
+     https://doi.org/10.1007/BF02122688
+[19] Christopher A. Taylor: A Comprehensive Framework for the Snake-in-the-Box
+     Problem. Thesis, University of Georgia, 2007. Archived copy:
+     https://web.archive.org/web/20260616091412/https://www.ai.uga.edu/sites/default/files/inline-files/theses/taylor_christopher_a_200712_ms.pdf
+[20] S. Meyerson: Finding Longest Paths in Hypercubes: 11 New Lower Bounds for
+     Snakes, Coils, and Symmetrical Coils. Thesis, University of Georgia,
+     2015. https://openscholar.uga.edu/record/17625
+[21] D. Allison, D. Paulusma: New Bounds for the Snake-in-the-Box Problem,
+     2016. https://arxiv.org/abs/1603.05119
+[22] T. Balyo, K. Fieger, C. Schulz: Optimal Longest Paths by Dynamic
+     Programming, 2017. https://arxiv.org/abs/1702.04170
